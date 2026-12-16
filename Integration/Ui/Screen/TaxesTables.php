@@ -6,12 +6,11 @@
 
 declare(strict_types=1);
 
-namespace Foresi\TaxesAndContributions\Infrastructure\Screen;
+namespace Foresi\TaxesAndContributions\Integration\Ui\Screen;
 
 use Foresi\Shared\Application\View\ListDefinition;
 use Foresi\Shared\Application\View\ListSlot;
 use Foresi\Shared\Application\View\ListTablePage;
-use Foresi\Shared\Application\View\ListTables;
 use Foresi\Shared\Application\View\RowConditions;
 use Foresi\Shared\Application\View\ViewFilter;
 use Foresi\Shared\Infrastructure\View\FilterSheet;
@@ -20,14 +19,15 @@ use Foresi\TaxesAndContributions\Application\View\TaxForecastLists;
 use Foresi\TaxesAndContributions\Application\View\TaxPaymentLists;
 use Foresi\TaxesAndContributions\Application\View\TaxSummaryLists;
 use Foresi\TaxesAndContributions\Infrastructure\Column\ComparisonRow;
-use Foresi\TaxesAndContributions\Infrastructure\Column\MethodComparisonColumns;
 use Foresi\TaxesAndContributions\Infrastructure\Column\PaymentRow;
 use Foresi\TaxesAndContributions\Infrastructure\Column\SummaryRow;
-use Foresi\TaxesAndContributions\Infrastructure\Column\TaxForecastColumns;
 use Foresi\TaxesAndContributions\Infrastructure\Column\TaxForecastRow;
-use Foresi\TaxesAndContributions\Infrastructure\Column\TaxPaymentColumns;
-use Foresi\TaxesAndContributions\Infrastructure\Column\TaxSummaryColumns;
-use Foresi\TaxesAndContributions\Infrastructure\Controller\TaxesController;
+use Foresi\TaxesAndContributions\Integration\Ui\Column\MethodComparisonColumns;
+use Foresi\TaxesAndContributions\Integration\Ui\Column\TaxForecastColumns;
+use Foresi\TaxesAndContributions\Integration\Ui\Column\TaxPaymentColumns;
+use Foresi\TaxesAndContributions\Integration\Ui\Column\TaxSummaryColumns;
+use Foresi\TaxesAndContributions\Integration\Ui\Controller\TaxesController;
+use Foresi\Ui\Contract\ListTables;
 use Foresi\Ui\Contract\WorkingState;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Contracts\Translation\TranslatorInterface;
@@ -49,7 +49,6 @@ final readonly class TaxesTables
         private TaxForecastLists $forecastLists,
         private TaxPaymentLists $paymentLists,
         private MethodComparisonLists $comparisonLists,
-        /** @var ListTables<WorkingState> */
         private ListTables $listTable,
         private FilterSheet $filterSheet,
         private TaxesScreen $screen,

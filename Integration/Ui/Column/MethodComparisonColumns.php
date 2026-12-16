@@ -6,13 +6,14 @@
 
 declare(strict_types=1);
 
-namespace Foresi\TaxesAndContributions\Infrastructure\Column;
+namespace Foresi\TaxesAndContributions\Integration\Ui\Column;
 
 use Foresi\Shared\Domain\Money;
 use Foresi\Shared\Domain\View\AttributeType;
 use Foresi\TaxesAndContributions\Application\View\MethodComparisonLists;
 use Foresi\TaxesAndContributions\Contract\ExpenseMethod;
-use Foresi\TaxesAndContributions\Infrastructure\Screen\TaxesScreen;
+use Foresi\TaxesAndContributions\Infrastructure\Column\ComparisonRow;
+use Foresi\TaxesAndContributions\Integration\Ui\Screen\TaxesScreen;
 use Foresi\Ui\Contract\Attribute;
 use Foresi\Ui\Contract\DataSource;
 

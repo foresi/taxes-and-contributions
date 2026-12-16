@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\TaxesAndContributions\Infrastructure\Screen;
+namespace Foresi\TaxesAndContributions\Integration\Ui\Screen;
 
 use Foresi\Instance\Application\InstanceClock;
 use Foresi\Shared\Domain\Money;
@@ -24,7 +24,7 @@ use Foresi\TaxesAndContributions\Contract\StatusKind;
 use Foresi\TaxesAndContributions\Contract\StatusPeriod;
 use Foresi\TaxesAndContributions\Contract\YearInputsView;
 use Foresi\TaxesAndContributions\Infrastructure\Column\StatusRow;
-use Foresi\TaxesAndContributions\Infrastructure\Controller\ProfileController;
+use Foresi\TaxesAndContributions\Integration\Ui\Controller\ProfileController;
 use Foresi\Ui\Contract\WorkingState;
 use Symfony\Component\HttpFoundation\RequestStack;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;

@@ -6,10 +6,11 @@
 
 declare(strict_types=1);
 
-namespace Foresi\TaxesAndContributions\Infrastructure\Column;
+namespace Foresi\TaxesAndContributions\Integration\Ui\Column;
 
 use Foresi\Shared\Domain\View\AttributeType;
 use Foresi\TaxesAndContributions\Application\View\ProfileStatusLists;
+use Foresi\TaxesAndContributions\Infrastructure\Column\StatusRow;
 use Foresi\Ui\Contract\Attribute;
 use Foresi\Ui\Contract\DataSource;
 use Symfony\Contracts\Translation\TranslatorInterface;

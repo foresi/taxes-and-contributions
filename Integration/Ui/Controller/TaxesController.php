@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\TaxesAndContributions\Infrastructure\Controller;
+namespace Foresi\TaxesAndContributions\Integration\Ui\Controller;
 
 use Foresi\Instance\Application\InstanceClock;
 use Foresi\Shared\Contract\RefusalKind;
@@ -16,8 +16,8 @@ use Foresi\TaxesAndContributions\Application\TaxesAccess;
 use Foresi\TaxesAndContributions\Application\TaxesRefused;
 use Foresi\TaxesAndContributions\Contract\EstimateView;
 use Foresi\TaxesAndContributions\Contract\ExpenseMethod;
-use Foresi\TaxesAndContributions\Infrastructure\Screen\TaxesScreen;
-use Foresi\TaxesAndContributions\Infrastructure\Screen\TaxesTables;
+use Foresi\TaxesAndContributions\Integration\Ui\Screen\TaxesScreen;
+use Foresi\TaxesAndContributions\Integration\Ui\Screen\TaxesTables;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;

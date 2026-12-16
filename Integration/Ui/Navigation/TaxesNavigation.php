@@ -6,10 +6,10 @@
 
 declare(strict_types=1);
 
-namespace Foresi\TaxesAndContributions\Infrastructure\Navigation;
+namespace Foresi\TaxesAndContributions\Integration\Ui\Navigation;
 
 use Foresi\TaxesAndContributions\Application\TaxesAccess;
-use Foresi\TaxesAndContributions\Infrastructure\Controller\TaxesController;
+use Foresi\TaxesAndContributions\Integration\Ui\Controller\TaxesController;
 use Foresi\Ui\Contract\Navigation\CoreNavigationAreas;
 use Foresi\Ui\Contract\Navigation\NavigationItem;
 use Foresi\Ui\Contract\Navigation\NavigationItemProvider;

@@ -14,7 +14,7 @@
 {% set record_size = 'lg' %}
 {% set record_reload = true %}
 {% set crumbs = [{label: 'nav.group.money'|trans}, {label: 'taxes.profile.title'|trans, href: path('app_taxes_profile')}, {label: 'taxes.profile.statuses'|trans}] %}
-{% set token = csrf_token(constant('Foresi\\TaxesAndContributions\\Infrastructure\\Controller\\ProfileController::TOKEN')) %}
+{% set token = csrf_token(constant('Foresi\\TaxesAndContributions\\Integration\\Ui\\Controller\\ProfileController::TOKEN')) %}
 
 {% block title %}{{ 'taxes.profile.statuses'|trans }}{% endblock %}
 

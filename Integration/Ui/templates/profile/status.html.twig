@@ -18,7 +18,7 @@
     <div class="grid max-w-2xl gap-4">
         <p class="m-0 text-small text-muted">{{ 'taxes.profile.status.description'|trans }}</p>
         <form method="post" id="taxes-status-form" action="{{ path('app_taxes_profile_status_new') }}" class="grid gap-4" novalidate>
-            <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\TaxesAndContributions\\Infrastructure\\Controller\\ProfileController::TOKEN')) }}">
+            <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\TaxesAndContributions\\Integration\\Ui\\Controller\\ProfileController::TOKEN')) }}">
             <twig:Ui:Select name="change" id="change" :label="'taxes.profile.field.change'|trans" :options="choices" :value="values.change" :error="errors.change is defined ? errors.change|trans : null" />
             <twig:Ui:TextInput name="validFrom" id="validFrom" type="date" :label="'taxes.profile.field.valid_from'|trans" :help="'taxes.profile.field.valid_from_help'|trans" :value="values.validFrom" :error="errors.validFrom is defined ? errors.validFrom|trans : null" />
             <twig:Ui:TextInput name="base" id="base" :label="'taxes.profile.field.base'|trans" :help="'taxes.profile.field.base_help'|trans" :value="values.base" :error="errors.base is defined ? errors.base|trans : null" inputmode="decimal" autocomplete="off" />

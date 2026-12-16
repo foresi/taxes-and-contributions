@@ -29,7 +29,7 @@
 
 {% block sheet_body %}
     <form id="taxes-year-form" method="post" action="{{ action }}" class="grid gap-6" novalidate data-taxes-year-form data-taxes-section="{{ section }}">
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\TaxesAndContributions\\Infrastructure\\Controller\\ProfileController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\TaxesAndContributions\\Integration\\Ui\\Controller\\ProfileController::TOKEN')) }}">
         {% if errors.form is defined %}<twig:Ui:Alert tone="error">{{ errors.form|trans }}</twig:Ui:Alert>{% endif %}
 
         {% if section == 'expenses' %}

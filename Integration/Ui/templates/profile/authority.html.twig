@@ -14,7 +14,7 @@
 
 {% block dialog_body %}
     <form method="post" id="taxes-authority-form" action="{{ path('app_taxes_profile_authority', {authority: authority}) }}" class="grid gap-4" novalidate>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\TaxesAndContributions\\Infrastructure\\Controller\\ProfileController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\TaxesAndContributions\\Integration\\Ui\\Controller\\ProfileController::TOKEN')) }}">
         <twig:Ui:TextInput name="account" id="account" :label="'taxes.profile.field.account'|trans" :help="'taxes.profile.field.account_help'|trans" :value="values.account" :error="errors.account is defined ? errors.account|trans : null" autocomplete="off" />
         <twig:Ui:TextInput name="variableSymbol" id="variableSymbol" :label="'taxes.profile.field.variable_symbol'|trans" :value="values.variableSymbol" :error="errors.variableSymbol is defined ? errors.variableSymbol|trans : null" inputmode="numeric" autocomplete="off" />
     </form>

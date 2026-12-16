@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\TaxesAndContributions\Infrastructure\Controller;
+namespace Foresi\TaxesAndContributions\Integration\Ui\Controller;
 
 use Foresi\Shared\Application\View\ListSlot;
 use Foresi\Shared\Contract\RefusalKind;
@@ -25,10 +25,10 @@ use Foresi\TaxesAndContributions\Contract\Authority;
 use Foresi\TaxesAndContributions\Contract\AuthorityAccountView;
 use Foresi\TaxesAndContributions\Contract\DeductionType;
 use Foresi\TaxesAndContributions\Contract\ReturnRoute;
-use Foresi\TaxesAndContributions\Infrastructure\Column\ProfileStatusColumns;
 use Foresi\TaxesAndContributions\Infrastructure\Column\StatusRow;
-use Foresi\TaxesAndContributions\Infrastructure\Screen\ProfileScreen;
-use Foresi\Ui\View\ListTable;
+use Foresi\TaxesAndContributions\Integration\Ui\Column\ProfileStatusColumns;
+use Foresi\TaxesAndContributions\Integration\Ui\Screen\ProfileScreen;
+use Foresi\Ui\Contract\ListTables;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
@@ -57,7 +57,7 @@ final class ProfileController extends AbstractController
         private readonly TaxesAccess $access,
         private readonly TranslatorInterface $translator,
         private readonly ProfileStatusLists $lists,
-        private readonly ListTable $listTable,
+        private readonly ListTables $listTable,
         private readonly FilterSheet $filterSheet,
     ) {
     }
